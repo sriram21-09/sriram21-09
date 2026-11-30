@@ -1,13 +1,15 @@
+
 <div align="center">
 
-# Kasukurthi Sriram
+# Sriram Kasukurthi
 
-### SOC Analyst · Detection Engineering · Defensive Security
+### Cybersecurity · Security Operations · Detection Engineering
 
-Building security systems that detect, analyze, and respond to threats — not just monitor them.
+Final-year B.Tech Cybersecurity student focused on defensive security,
+threat detection and security systems engineering.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sriram-kasukurthi-600027275)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0d0d14?style=for-the-badge&logo=googlechrome&logoColor=00f0ff)](https://sriram21-09.github.io/sriram21-09/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sriram21-09.github.io/sriram21-09/)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/sriram.2109)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sriramkasukurthi2109@gmail.com)
 
@@ -15,183 +17,324 @@ Building security systems that detect, analyze, and respond to threats — not j
 
 ---
 
-## About
+## About Me
 
-B.Tech Computer Science (Cybersecurity) student at **Parul University**, graduating September 2027.
+I am a final-year B.Tech Computer Science Engineering student
+specializing in Cybersecurity at **Parul University, India**,
+with an expected graduation in 2027.
 
-I build security platforms that go beyond passive monitoring — systems that trap attackers, score threats with ML, and generate actionable intelligence. My work combines **SOC operations**, **detection engineering**, and **secure software engineering** with hands-on experience across 4+ cybersecurity internships.
+My technical interests lie at the intersection of security operations,
+detection engineering, network security and software engineering.
+I focus on understanding how security systems collect telemetry,
+identify suspicious activity, correlate events and support
+analyst-driven investigations.
 
-**Core focus areas:**
+My project experience includes leading the development of
+**PhantomNet**, a distributed honeypot and threat intelligence
+framework, and backend engineering for **Asterion**, an explainable
+telecom localization and investigation platform.
 
-- Detection Engineering & Threat Detection
-- SOC Operations & Log Analysis
-- Network Security & Traffic Analysis
-- Incident Response & Alert Triage
-- Deception Technologies (Honeypots)
-- AI/ML for Threat Scoring
-- Secure Software Engineering
+I am Microsoft SC-900 certified and a national-level cybersecurity
+hackathon finalist, currently seeking internship opportunities in
+security operations and defensive cybersecurity engineering.
+
+### Areas of Focus
+
+- Security Operations and Security Monitoring
+- Threat Detection and Detection Engineering
+- Incident Response and Log Analysis
+- Network Security and Traffic Analysis
+- Cyber Deception and Honeypot Technologies
+- Threat Intelligence and Attack Correlation
+- Security Automation and Backend Engineering
 
 ---
 
-## 🛡️ Flagship Project
+## Featured Projects
 
-### [PhantomNet](https://github.com/sriram21-09/PhantomNet) — AI-Driven Distributed Honeypot & Threat Detection Platform
+### [PhantomNet](https://github.com/sriram21-09/PhantomNet)
 
-> Academic capstone project — active development
+**AI-Driven Distributed Honeypot & Threat Intelligence Platform**
 
-A multi-layered honeypot deception framework that deploys intelligent traps across SSH, HTTP, FTP, and SMTP protocols, capturing and analyzing network threats with ML-powered behavioral scoring.
+`Academic Capstone Project` · `Project Lead & System Architect`
 
-**Architecture:**
+PhantomNet is a cybersecurity research and engineering project
+designed to explore how distributed deception infrastructure,
+machine learning and structured threat intelligence can support
+security monitoring and analyst-driven investigations.
 
+The platform integrates multi-protocol honeypots, centralized
+security telemetry, hybrid threat scoring, attack correlation
+and security artifact generation.
+
+#### System Architecture
+
+```mermaid
+flowchart TD
+    A["Network Interactions"] --> B["Deception Mesh"]
+    B --> C["SSH · HTTP · FTP · SMTP"]
+    C --> D["Centralized Event Ingestion"]
+    D --> E["Feature Engineering"]
+    E --> F["Random Forest + Isolation Forest"]
+    F --> G["Threat Scoring & SHAP Explainability"]
+    G --> H["Attack Campaign Correlation"]
+    H --> I["MITRE ATT&CK Mapping"]
+    I --> J["Sigma · Snort · STIX/TAXII"]
+    G --> K["Security Dashboard"]
+    J --> K
 ```
-Internet → SSH / HTTP / FTP / SMTP Honeypots (Docker)
-              ↓
-         Log Collection & Feature Engineering
-              ↓
-         ML Threat Scoring (Random Forest + Isolation Forest + SHAP)
-              ↓
-         PostgreSQL + FastAPI Backend (20+ API endpoints)
-              ↓
-         React SOC Dashboard (WebSocket streaming, GeoIP mapping)
-```
 
-**What's actually built:**
+#### Technical Capabilities
 
-- 4-protocol honeypots with Docker containerization and per-service Dockerfiles
-- ML ensemble pipeline with trained models (Random Forest, Isolation Forest), SHAP explainability
-- LSTM temporal analysis module for sequential attack pattern detection
-- FastAPI backend with TAXII/STIX 2.1 export, MITRE ATT&CK v14 mappings, JWT + RBAC auth
-- React dashboard with real-time WebSocket streaming
-- CI/CD via GitHub Actions, database migrations, MLflow experiment tracking
-- GeoIP attack geolocation using MaxMind GeoLite2
+- Distributed SSH, HTTP, FTP and SMTP honeypots
+- Centralized security event ingestion and processing
+- Hybrid Random Forest and Isolation Forest threat scoring
+- SHAP-based model explainability
+- DBSCAN-based attack campaign correlation
+- MITRE ATT&CK technique mapping
+- Sigma and Snort detection rule generation
+- STIX 2.1 and TAXII 2.1 threat intelligence integration
+- React-based security dashboard with WebSocket updates
+- Containerized infrastructure and automated testing workflows
 
-**Stack:** `Python` · `FastAPI` · `React` · `PostgreSQL` · `Docker` · `Scikit-Learn` · `TensorFlow` · `SHAP` · `MLflow` · `Scapy` · `ELK Stack`
+#### My Contributions
 
-**Status:** Development / MVP — actively iterated through 21+ weekly sprints
+- Led a four-member development team and coordinated
+  system architecture and technical integration.
+- Contributed to the design of the deception, intelligence
+  and observability architecture.
+- Contributed to centralized event ingestion, attack
+  correlation and ML-based threat scoring integration.
+- Collaborated on MITRE ATT&CK mapping, detection rule
+  generation and structured threat intelligence integration.
+- Supported project planning, testing, documentation
+  and development coordination.
 
----
+**Technology Stack**
 
-## 🔍 Major Project
+`Python` `FastAPI` `PostgreSQL` `Redis` `React`
+`Docker` `Scikit-learn` `SHAP` `GitHub Actions`
 
-### [Asterion](https://github.com/sriram21-09/Asterion) — Telecom Localization & Investigation Platform
+> PhantomNet is an academic research project. Its experimental
+> results and implementation limitations are documented in
+> the project repository.
 
-> Built for E-Rakshak 2026 hackathon · MIT License
-
-An open-source investigation support platform demonstrating scientific multilateration, Kalman tracking, confidence estimation, and evidence-based telecom localization for law enforcement use cases.
-
-**Stack:** `Python` · `FastAPI` · `React`
-
----
-
-## 📂 Other Projects
-
-**[AI Health Assistant](https://github.com/sriram21-09/AI-Powered-Health-Assistant)** — AI-assisted symptom analysis using Gemini 2.0 Flash with NLP preprocessing, voice input, and offline fallback.
-`React` · `TypeScript` · `Gemini AI`
-
-**[Network Packet Analyzer](https://github.com/sriram21-09/PRODIGY_CS_05)** — Packet capture and protocol analysis tool. Built during Prodigy InfoTech internship.
-`Shell` · `Linux`
-
-**[Security Assessment Tools](https://github.com/sriram21-09/PRODIGY_CS_04)** — Password strength validation and security assessment scripts.
-`Shell` · `Python`
-
-**[Caesar Cipher Tool](https://github.com/sriram21-09/PRODIGY_CS_01)** — Encryption/decryption implementation.
-`Python`
+**[Explore Repository](https://github.com/sriram21-09/PhantomNet)**
 
 ---
 
-## 💼 Experience
+### [Asterion](https://github.com/sriram21-09/Asterion)
 
-**Cybersecurity Content & Research Associate** — Vexorion Quantum AI *(Jul 2025 – Present)*
-> Cybersecurity research on real-world threats, ransomware campaigns, and SOC detection strategies. Working with Splunk, Wazuh, ELK Stack, Burp Suite, and OSINT frameworks.
+**Explainable Telecom Localization & Investigation Platform**
 
-**AI Project Intern** — Edunet Foundation (Microsoft, SAP, AICTE TechSaksham) *(Jan – Feb 2025)*
-> 4-week AICTE internship developing an AI-Powered Health Assistant with NLP symptom analysis. Evaluated by Microsoft and SAP industry experts.
+`National Hackathon Finalist Project` · `Backend & Integration Lead`
 
-**Cybersecurity Intern** — Red User Technologies *(2025)*
-> Security operations, vulnerability assessment, and defensive security tasks.
+Asterion is an investigation support platform designed to demonstrate
+scientific telecom localization using measurements from multiple
+cell towers.
 
-**Software Development Intern** — ShadowFox *(2025)*
-> Full-stack software development and engineering fundamentals.
+The platform combines mathematical localization methods,
+uncertainty estimation, structured investigation workflows
+and reproducible evidence generation.
 
-**Development Intern** — TechnoHacks *(2025)*
-> Development projects and team collaboration practices.
+#### Technical Capabilities
 
-**Cybersecurity Intern** — Prodigy InfoTech *(2024)*
-> Built network packet analyzers, security assessment tools, and applied cybersecurity in practical projects.
+- Call Detail Record (CDR) ingestion and validation
+- Operator-specific data parsing
+- Scientific multilateration and weighted centroid estimation
+- Kalman filtering for sequential location estimation
+- Confidence and uncertainty estimation
+- Investigation case management
+- SHA-256-based evidence reproducibility hashing
+- REST API-driven backend architecture
+- Interactive investigation visualization
+- Automated testing and containerized deployment workflows
 
-**Academic Project Lead** — PhantomNet, Parul University *(2026 – Present)*
-> Designing architecture, building backend components, and leading detection workflow development for a distributed honeypot platform.
+#### My Contributions
 
----
+- Led backend development and integration within
+  a three-member development team.
+- Developed backend services for CDR ingestion,
+  validation and investigation case management.
+- Developed evidence generation workflows incorporating
+  SHA-256 reproducibility hashing.
+- Contributed to database architecture, API development,
+  automated testing and continuous integration.
+- Coordinated technical integration and release preparation.
 
-## 🛠️ Technical Skills
+**Technology Stack**
 
-### Security & SOC
-SOC Operations · Detection Engineering · Threat Detection & Response · Incident Response · Alert Triage · Log Analysis · Threat Hunting · Network Security Monitoring · Vulnerability Assessment · MITRE ATT&CK · OWASP Top 10 · NIST Cybersecurity Framework
+`Python` `FastAPI` `SQLAlchemy` `SQLite` `Alembic`
+`React` `TypeScript` `NumPy` `SciPy` `Docker`
 
-### Security Tools
-Splunk · ELK Stack · Wazuh · Wireshark · Nmap · Burp Suite · OWASP ZAP · Metasploit · OpenVAS · Netcat · Scapy · TryHackMe
+#### Recognition
 
-### Network & Infrastructure
-Firewalls · IDS/IPS · VPN · TCP/IP Analysis · DNS Security · Traffic Analysis · Identity & Access Management (IAM)
+Asterion was presented at the **E-Rakshak Hackathon 2026
+Grand Finale**, organized by Surat City Police in collaboration
+with SVNIT Surat.
 
-### Programming & Automation
-Python · Java · JavaScript · TypeScript · SQL · Bash · PowerShell
+Team Cyber Titans was among **32 teams shortlisted from
+485+ registered teams nationwide**.
 
-### Backend & Data
-FastAPI · REST APIs · PostgreSQL · SQLite · MySQL · SQLAlchemy · WebSockets
+> Asterion is an investigation support prototype. Localization
+> estimates depend on input data quality, measurement assumptions
+> and uncertainty, rather than guaranteeing an exact device location.
 
-### Frontend
-React · Tailwind CSS · Vite · HTML/CSS/JS
-
-### DevOps & Infrastructure
-Docker · Docker Compose · Git · GitHub Actions · CI/CD · Linux · Shell Scripting
-
-### AI / ML
-Scikit-Learn · TensorFlow · SHAP · MLflow · Pandas · NumPy · Ensemble Methods
-
----
-
-## 🎓 Certifications
-
-- **Cybersecurity Foundation** — Palo Alto Networks Academy
-- **SC-900: Microsoft Security, Compliance, and Identity Fundamentals** — Microsoft
-- **CCNA Certified** — Cisco Networking Academy
-- **Cybersecurity Analyst Job Simulation** — Tata Group
-- **TryHackMe** — Ongoing practice in offensive & defensive security
+**[Explore Repository](https://github.com/sriram21-09/Asterion)**
 
 ---
 
-## 📚 Currently Learning
+## Technical Expertise
 
-- Splunk (Advanced SIEM)
-- Microsoft Sentinel
-- Threat Hunting
-- Cloud Security
-- Secure Software Architecture
+| Domain | Technologies & Concepts |
+| :--- | :--- |
+| **Security Operations** | Threat Detection, Threat Hunting, Incident Response, Log Analysis, MITRE ATT&CK |
+| **SIEM — Practical Labs** | Splunk, Wazuh, ELK Stack, Microsoft Sentinel |
+| **Detection & Intelligence** | Sigma, Snort, STIX/TAXII, Honeypots, Anomaly Detection |
+| **Security Tools** | Wireshark, Nmap, Burp Suite, Metasploit, OWASP ZAP, OpenVAS |
+| **Networking & Systems** | TCP/IP, DNS, IDS/IPS, Linux, Windows, Active Directory, Windows Event Logs |
+| **Programming & Automation** | Python, Bash, PowerShell |
+| **Backend Engineering** | FastAPI, REST APIs, SQLAlchemy, PostgreSQL, SQLite |
+| **DevOps & Infrastructure** | Docker, Docker Compose, Git, GitHub Actions |
+| **Project-Level ML Integration** | Random Forest, Isolation Forest, DBSCAN, SHAP |
+
+The skills listed reflect academic projects, internship assignments
+and practical laboratory experience.
 
 ---
 
-## GitHub
+## Internship Experience
+
+### TechnoHacks Solutions Pvt. Ltd.
+
+**Cybersecurity & Digital Forensics Intern**
+
+*January 2025 – February 2025*
+
+- Performed network scanning and enumeration using Nmap.
+- Conducted packet and network protocol analysis using Wireshark.
+- Assessed SSL/TLS configurations using Qualys SSL Labs.
+- Analyzed server logs for suspicious activity and authentication failures.
+- Developed a Python script to identify failed authentication attempts.
+- Completed scenario-based risk assessment and incident response planning.
+
+**[Internship Repository](https://github.com/sriram21-09/TechnoHacks-Internship)**
+
+### Edunet Foundation — TechSaksham
+
+**Artificial Intelligence Intern**
+
+*January 2025 – February 2025*
+
+*Microsoft & SAP joint CSR initiative, implemented by Edunet Foundation.*
+
+- Developed an AI-powered health assistant prototype.
+- Applied natural language processing concepts to user input.
+- Worked on text-based and voice-based interaction.
+- Gained practical exposure to AI application development
+  through project-based learning.
+
+**[Project Repository](https://github.com/sriram21-09/AI-Powered-Health-Assistant)**
+
+---
+
+## Achievements
+
+### E-Rakshak Hackathon 2026 — National Finalist
+
+- Represented **Team Cyber Titans** as Team Leader.
+- Presented Asterion at the Grand Finale on 10 October 2026.
+- Among 32 teams shortlisted from 485+ registrations nationwide.
+- Organized by Surat City Police in collaboration with SVNIT Surat.
+
+### TryHackMe — Top 8% Ranking
+
+- Achieved a top 8% platform ranking as of November 2026.
+- Practical learning across cybersecurity tools, network security,
+  security monitoring and defensive security concepts.
+
+**[View TryHackMe Profile](https://tryhackme.com/p/sriram.2109)**
+
+---
+
+## Certifications & Training
+
+### Professional Certification
+
+| Certification | Issuer | Year |
+| :--- | :--- | :---: |
+| Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900) | Microsoft | 2025 |
+
+### Technical Training & Academic Credentials
+
+| Course / Credential | Issuer | Year |
+| :--- | :--- | :---: |
+| CCNA: Introduction to Networks | Cisco Networking Academy | 2025 |
+| Cryptography and Network Security — Elite | NPTEL, IIT Kharagpur | 2025 |
+| Introduction to Internet of Things — Elite + Silver (87%) | NPTEL, IIT Kharagpur | 2026 |
+| Network Security Fundamentals | Palo Alto Networks Cybersecurity Academy | 2026 |
+| Cloud Security Fundamentals | Palo Alto Networks Cybersecurity Academy | 2026 |
+
+---
+
+## Additional Projects
+
+| Project | Description | Technologies |
+| :--- | :--- | :--- |
+| [AI-Powered Health Assistant](https://github.com/sriram21-09/AI-Powered-Health-Assistant) | AI-assisted health information prototype with natural language and voice interaction | React, TypeScript, Gemini AI |
+| [Caesar Cipher](https://github.com/sriram21-09/PRODIGY_CS_01) | Educational implementation of classical encryption and decryption | Python |
+| [Image Encryption](https://github.com/sriram21-09/PRODIGY_CS_02) | Educational image encryption exercise | Python |
+| [Password Strength Checker](https://github.com/sriram21-09/PRODIGY_CS_03) | Password strength evaluation script | Python |
+| [Network Packet Analyzer](https://github.com/sriram21-09/PRODIGY_CS_05) | Educational packet capture and network traffic analysis exercise | Shell, Linux |
+
+---
+
+## Education
+
+**Parul University — Vadodara, Gujarat, India**
+
+Bachelor of Technology in Computer Science Engineering
+(Cybersecurity)
+
+**2023 – Expected 2027**
+
+---
+
+## Current Learning & Development
+
+I am currently focused on strengthening my practical capabilities in:
+
+- SIEM-based security monitoring and investigation
+- Detection rule development and validation
+- Windows event log analysis and endpoint security
+- Threat hunting and incident response methodologies
+- Network security monitoring and traffic analysis
+- Secure backend architecture and security automation
+
+My goal is to develop strong technical foundations in defensive
+cybersecurity through hands-on projects, practical labs and
+continuous learning.
+
+---
+
+## Connect With Me
+
+I am open to cybersecurity internship opportunities, technical
+collaboration and professional networking in security operations,
+detection engineering and defensive security.
 
 <div align="center">
 
-<a href="https://github.com/sriram21-09">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sriram21-09&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=8b949e&icon_color=3fb950&ring_color=58a6ff" />
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/sriram21-09">
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=sriram21-09&theme=dark&hide_border=true&background=00000000&ring=58a6ff&fire=3fb950&currStreakLabel=58a6ff&sideNums=8b949e&sideLabels=8b949e&dates=484f58" />
-</a>
-
-</div>
+[LinkedIn](https://linkedin.com/in/sriram-kasukurthi-600027275)
+&nbsp;·&nbsp;
+[Portfolio](https://sriram21-09.github.io/sriram21-09/)
+&nbsp;·&nbsp;
+[TryHackMe](https://tryhackme.com/p/sriram.2109)
+&nbsp;·&nbsp;
+[Email](mailto:sriramkasukurthi2109@gmail.com)
 
 ---
 
-<div align="center">
-
-*Building systems where security is the architecture, not the afterthought.*
-
-**[Portfolio](https://sriram21-09.github.io/sriram21-09/)** · **[LinkedIn](https://linkedin.com/in/sriram-kasukurthi-600027275)** · **[sriramkasukurthi2109@gmail.com](mailto:sriramkasukurthi2109@gmail.com)**
+*Secure by design. Driven by evidence. Focused on defense.*
 
 </div>
